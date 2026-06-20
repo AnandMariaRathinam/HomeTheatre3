@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="HomeTheatre3.API/HomeTheatre3.API.csproj" />
+  <Project Path="HomeTheatre3.Application/HomeTheatre3.Application.csproj" />
+  <Project Path="HomeTheatre3.Domain/HomeTheatre3.Domain.csproj" />
+  <Project Path="HomeTheatre3.Infrastructure/HomeTheatre3.Infrastructure.csproj" />
+</Solution>

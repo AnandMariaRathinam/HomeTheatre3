@@ -1,0 +1,15 @@
+C:\Anand\project\HomeTheatre3\HomeTheatre3.Application\bin\Debug\net10.0\HomeTheatre3.Application.deps.json
+C:\Anand\project\HomeTheatre3\HomeTheatre3.Application\bin\Debug\net10.0\HomeTheatre3.Application.dll
+C:\Anand\project\HomeTheatre3\HomeTheatre3.Application\bin\Debug\net10.0\HomeTheatre3.Application.pdb
+C:\Anand\project\HomeTheatre3\HomeTheatre3.Application\bin\Debug\net10.0\HomeTheatre3.Domain.dll
+C:\Anand\project\HomeTheatre3\HomeTheatre3.Application\bin\Debug\net10.0\HomeTheatre3.Domain.pdb
+C:\Anand\project\HomeTheatre3\HomeTheatre3.Application\obj\Debug\net10.0\HomeTheatre3.Application.csproj.AssemblyReference.cache
+C:\Anand\project\HomeTheatre3\HomeTheatre3.Application\obj\Debug\net10.0\HomeTheatre3.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Anand\project\HomeTheatre3\HomeTheatre3.Application\obj\Debug\net10.0\HomeTheatre3.Application.AssemblyInfoInputs.cache
+C:\Anand\project\HomeTheatre3\HomeTheatre3.Application\obj\Debug\net10.0\HomeTheatre3.Application.AssemblyInfo.cs
+C:\Anand\project\HomeTheatre3\HomeTheatre3.Application\obj\Debug\net10.0\HomeTheatre3.Application.csproj.CoreCompileInputs.cache
+C:\Anand\project\HomeTheatre3\HomeTheatre3.Application\obj\Debug\net10.0\HomeThea.8B92CBEC.Up2Date
+C:\Anand\project\HomeTheatre3\HomeTheatre3.Application\obj\Debug\net10.0\HomeTheatre3.Application.dll
+C:\Anand\project\HomeTheatre3\HomeTheatre3.Application\obj\Debug\net10.0\refint\HomeTheatre3.Application.dll
+C:\Anand\project\HomeTheatre3\HomeTheatre3.Application\obj\Debug\net10.0\HomeTheatre3.Application.pdb
+C:\Anand\project\HomeTheatre3\HomeTheatre3.Application\obj\Debug\net10.0\ref\HomeTheatre3.Application.dll
